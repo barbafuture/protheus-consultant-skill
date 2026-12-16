@@ -67,13 +67,13 @@ Os exemplos de utilização estão na pasta `/examples`.
 
 ## MCP Protheus Source Repository
 
-Esta Skill pode ser integrada a um servidor MCP especializado que disponibiliza acesso controlado ao repositório completo de fontes do TOTVS Protheus Release 12.1.2510.
+Esta Skill pode ser integrada a um servidor MCP especializado que disponibiliza acesso controlado ao repositório completo de fontes do TOTVS Protheus independente da Release.
 
 ### O que o MCP disponibiliza
 
 O servidor MCP permite ao Claude consultar diretamente:
 
-* Fontes padrão da release 12.1.2510
+* Fontes padrão Protheus
 * Framework Protheus
 * Rotinas padrão
 * Funções internas
@@ -85,7 +85,7 @@ O servidor MCP permite ao Claude consultar diretamente:
 * Arquivos de configuração
 * Documentação técnica relacionada à release
 
-A release 12.1.2510 introduz diversas alterações de Framework, segurança, infraestrutura e componentes que impactam diretamente customizações ADVPL, integrações e processos de sustentação.
+Cada release introduz diversas alterações de Framework, segurança, infraestrutura e componentes que impactam diretamente customizações ADVPL, integrações e processos de sustentação.
 
 ### Capacidades da Skill com o MCP
 
