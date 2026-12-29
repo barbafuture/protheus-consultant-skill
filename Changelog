@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+* Metodologia: leitura do fonte padrão e das customizações, consultas somente leitura, validação do caminho completo e correção pela rotina
+* Novo arquivo de casos resolvidos
+* Modelo de configuração do ambiente local, mantido fora do repositório
+* Tabelas de Contratos (SIGAGCT), saldos por lote e por endereço
+* Correções: MATA242 é desmontagem (transferências são MATA260/MATA261); CT5 é o Lançamento Padrão e CTO as moedas; campos e parâmetros inexistentes removidos
+* README: instruções de instalação e estrutura corrigidas
+
 ## 1.0.0
 
 * Primeira versão da Skill

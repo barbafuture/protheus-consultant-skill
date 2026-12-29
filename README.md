@@ -53,17 +53,36 @@ Transformar o Claude em um Consultor e Analista Sênior TOTVS Protheus capaz de:
 
 ## Instalação
 
-1. Baixe o repositório.
-2. Compacte a pasta `skill`.
-3. Faça upload da Skill no Claude.
+1. Baixe o arquivo `claude.zip` e extraia.
+2. Faça upload do arquivo `protheus-consultant.skill` no Claude.
+3. Opcional: para usar fontes e dicionário do seu ambiente, extraia o `.skill` (é um zip), copie `references/ambiente-local.exemplo.md` para `references/ambiente-local.md`, preencha e compacte de novo antes do upload.
+
+O `ambiente-local.md` preenchido descreve a infraestrutura da empresa. Não o publique.
 
 ## Estrutura
 
-Veja a pasta `/skill` para a implementação principal.
+O `claude.zip` contém:
 
-## Exemplos
+* `protheus-consultant.skill`: a Skill pronta para upload
+* `protheus-tabelas-completo.md`: catálogo de tabelas
+* `protheus-parametros-completo.md`: catálogo de parâmetros
 
-Os exemplos de utilização estão na pasta `/examples`.
+Dentro da Skill:
+
+* `SKILL.md`: instruções e metodologia de atendimento
+* `references/tabelas-comuns.md`, `parametros-comuns.md` e `rotinas-e-erros.md`: referências resumidas
+* `references/casos-resolvidos.md`: sintomas recorrentes, causa e correção
+* `references/ambiente-local.exemplo.md`: modelo para descrever o seu ambiente
+* `references/*-completo.md`: catálogos completos
+
+## Como a Skill trabalha
+
+* Lê a rotina padrão e as customizações antes de concluir, quando tem acesso aos fontes
+* Confirma tabelas, campos e parâmetros no dicionário
+* Usa consultas somente leitura para provar a causa
+* Corrige pela rotina do sistema; alteração direta em banco é exceção e exige autorização
+* Separa o que foi verificado do que é hipótese
+* Deixa regras de negócio (LP, TES, contas) com os setores responsáveis
 
 ## MCP Protheus Source Repository
 
